@@ -1,0 +1,8 @@
+timestamp,event_type,source,src_ip,dst_ip,port,action,domain,bytes_out
+2026-05-17T09:00:00Z,firewall,fw01,198.51.100.44,10.0.0.5,22,deny,,0
+2026-05-17T09:00:01Z,firewall,fw01,198.51.100.44,10.0.0.5,80,deny,,0
+2026-05-17T09:00:02Z,firewall,fw01,198.51.100.44,10.0.0.5,443,deny,,0
+2026-05-17T09:00:03Z,firewall,fw01,198.51.100.44,10.0.0.5,445,deny,,0
+2026-05-17T09:00:04Z,firewall,fw01,198.51.100.44,10.0.0.5,3389,deny,,0
+2026-05-17T10:00:00Z,dns,dns01,10.0.0.8,,53,allow,command.example,0
+2026-05-17T11:00:00Z,network,proxy,10.0.0.9,203.0.113.10,443,allow,drop.example,45000000
